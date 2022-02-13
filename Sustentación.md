@@ -57,6 +57,8 @@ D=A
 
 M=D
 
+Se guarda el valor inicial de la pantalla en la posición 1.
+
 ***
 
 ## static int Final = 24575 > Líneas 4 a la 7:
@@ -68,6 +70,8 @@ D=M
 @2
  
 M=D
+
+En la posición 2 se irá guardando el valor final de la pantalla.
 
 ***
 
@@ -97,6 +101,8 @@ M;JGT
 
 M;JEQ
 
+Se verifica que el valor guardado en la posición 24576 sea 70, si no lo es se continuará con el ciclo, si lo es, se saldrá del ciclo.
+
 ***
 
 ## while (Actual <= Final) > Líneas 46 a la 51:
@@ -112,6 +118,8 @@ D;JLT
 @38
 
 D;JEQ
+
+El ciclo de "pintar" no se detiene hasta que se llegue al final de la pantalla, ósea hasta que la posición 24575 tenga el valor de -1.
 
 ***
 
@@ -133,6 +141,8 @@ M=-1
 @2
 
 M=M+1
+
+Ciclo de pintado donde se la va sumando una unidad al valor que está en la posición 2, paralelamente se agrega un -1 en la posición de memoria de este mismo valor, hasta llegar al final de la pantalla.
 
 ***
 
@@ -166,6 +176,8 @@ D;JGT
 
 D;JEQ
 
+Se guarda el valor 67 en la posición 3, se resta con el valor que haya en la posición 24576, si da 0 se sale del ciclo, si no, 
+
 ***
 
 ##  while (Actual <= Final) > Líneas 72 a la 75:
@@ -177,6 +189,8 @@ D=M
 @66
 
 D;JLT
+
+Se continúa en el ciclo mientras el valor de la posición 24575 sea menor a 0.
 
 ***
 
@@ -209,7 +223,7 @@ M=0
 
 M=M+1
 
-
+Ciclo en el que todas las posiciones a partir de 16384 se igualan a 0.
 
 
 
